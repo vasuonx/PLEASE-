@@ -12,5 +12,12 @@
         "password": "pass456",
         "expirydate": "15-06-2025",
         "Allowoffline": false
+    },
+    {
+        "device_id": "1da1cfe86af6efe0",
+        "username": "hari",
+        "password": "kali",
+        "expirydate": "15-06-2029",
+        "Allowoffline": false
     }
 ]
